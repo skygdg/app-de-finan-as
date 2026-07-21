@@ -1,0 +1,14 @@
+{
+    "saldo_atual": 2000.0,
+    "transacoes": [
+        {
+            "id": 1,
+            "descricao": "Sálario",
+            "valor": 1200.0,
+            "tipo": "Receita",
+            "periodo": "Mensal",
+            "pago": false,
+            "data_cadastro": "2026-06-22"
+        }
+    ]
+}
