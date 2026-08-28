@@ -17,7 +17,7 @@ O projeto também serviu como uma oportunidade para aplicar na prática conceito
 * Armazenamento persistente dos dados
 * Consulta e manipulação de informações através do banco de dados
 
-* ## 🎥 Demonstração
+* ##  Demonstração
 
 ![Demonstração do Sistema](Demonstração.gif)
 
