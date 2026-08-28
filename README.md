@@ -39,13 +39,13 @@ Sistema-Financeiro/
 > A estrutura pode variar conforme a versão atual do projeto.
 
 
-## 🗄️ Banco de dados
+##  Banco de dados
 
 O projeto utiliza **SQLite** para armazenar os dados financeiros.
 
 O banco de dados é local e não requer a instalação de um servidor de banco de dados separado.
 
-## 🎯 Objetivos de aprendizado
+##  Objetivos de aprendizado
 
 Este projeto foi desenvolvido principalmente para praticar:
 
@@ -57,7 +57,7 @@ Este projeto foi desenvolvido principalmente para praticar:
 * Git e controle de versão
 * Desenvolvimento de uma aplicação do início ao fim
 
-## 🔮 Próximas melhorias
+##  Próximas melhorias
 
 Algumas funcionalidades que podem ser implementadas futuramente:
 
@@ -71,7 +71,7 @@ Algumas funcionalidades que podem ser implementadas futuramente:
 * [ ] API para acesso aos dados
 * [ ] Dashboard financeiro
 
-## 👨‍💻 Autor
+##  Autor
 
 **Gabriel Ferreira dos Santos**
 
